@@ -1,8 +1,10 @@
 # Furniro - E-Commerce Furniture Application
 
 ## Group Members
-[Anaise Umugwaneza, 20251SEN258]
-[Queen Uwamucyo, 28243]
+Anaise Umugwaneza, 20251SEN258
+
+Queen Uwamucyo, 28243
+
 
 ## Selected Application
 Furniture e-commerce web application
@@ -50,14 +52,10 @@ consistent across all pages for predictability.
 - Clear, recognizable icons paired with labels where needed
 
 ## Challenges Faced
-[Fill in briefly, for example: adapting an existing UI kit to fit our 
-chosen concept within a tight timeframe, ensuring consistency across 
-all screens]
+One of the main challenges was adapting an existing Figma UI kit to fit our chosen concept within a tight timeframe, which meant reworking text, structure, and flow while keeping the design consistent across every screen. We also found it difficult to balance moving quickly with still applying good UI/UX principles rather than just leaving the template as it was. Connecting all screens into one smooth, logical prototype flow also took some trial and error, especially making sure navigation between pages felt natural.
 
 ## Conclusion
-[Fill in briefly, for example: This project helped us understand the 
-full UI/UX design process from problem identification through to an 
-interactive prototype, using Figma's design and prototyping tools.]
+This project gave us hands on experience with the full UI/UX design process, from identifying a real problem and understanding our target user, through to wireframing, high fidelity design, and building an interactive prototype in Figma. It helped us understand how design decisions like color, typography, and layout affect usability, and how important consistency is across a full application rather than just individual screens. Overall, the project strengthened our practical skills in Figma and gave us a clearer picture of how real UI/UX projects move from an idea to a working prototype.
 
 ## Figma Project Link
-[Paste your public Figma link here, set to "Anyone with the link can view"]
+https://www.figma.com/design/YkznvjNh4qnVjT3kapNYAa/Furniro?node-id=0-1&t=05gMaEVXxe67aGMG-1
